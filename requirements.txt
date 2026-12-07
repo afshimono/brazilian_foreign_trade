@@ -51,7 +51,7 @@ pyrsistent==0.20.0
 python-dateutil==2.9.0.post0
 pytz==2026.2
 PyYAML==6.0.4
-pyzmq==27.1.0
+pyzmq==27.3.0
 qtconsole==5.7.2
 requests==2.34.2
 scikit-learn==1.9.0
