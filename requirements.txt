@@ -31,7 +31,7 @@ jupyter-nbextensions-configurator==0.6.4
 kiwisolver==1.5.1
 lxml==6.2.1
 MarkupSafe==3.0.4
-matplotlib==3.11.1
+matplotlib==3.11.2
 mistune==3.4.0
 nbconvert==7.17.2
 nbformat==5.10.4
