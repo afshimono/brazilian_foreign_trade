@@ -50,7 +50,7 @@ pyparsing==3.3.3
 pyrsistent==0.20.0
 python-dateutil==4.0.0
 pytz==2026.2
-PyYAML==6.0.4
+PyYAML==6.0.5
 pyzmq==27.3.0
 qtconsole==5.7.2
 requests==2.34.2
